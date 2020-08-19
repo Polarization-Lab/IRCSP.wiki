@@ -8,11 +8,12 @@ You can read more about the project:
 [First results from an uncooled LWIR polarimeter for CubeSat Deployment](https://www.researchgate.net/publication/342670255_First_results_from_an_uncooled_LWIR_polarimeter_for_cubesat_deployment)
 
 ## Wiki Overview
-This wiki is divided into 4 sections
-1. Instrument control <br/>
-2. File I/O <br/>
-3. Calibration <br/>
-4. Data Reduction <br/>
+This wiki is divided into 5 sections
+1. Instrument Design and Components <br/>
+2. Instrument control <br/>
+3. File I/O <br/>
+4. Calibration <br/>
+5. Data Reduction <br/>
 
 ## Contributors
 Kira Hart<br/>
