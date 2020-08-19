@@ -1,0 +1,24 @@
+# Welcome to the IRCSP wiki!
+
+![](https://github.com/kira-hart/stepper-polarimeter/blob/master/wiki_images/Full_Logo3gray.png)
+
+Until recently CubeSat sized long-wave infrared (LWIR) polarimeters were not feasible due to detector cooling requirements.  While uncooled microbolometer detectors have opened the door for LWIR polarimetric imaging, the optical design of compact instruments capable of producing precise linear Stokes measurements poses considerable optical design and data reduction challenges. To meet the requirements for spaceflight, an InfraRed Channeled Spectro-Polarimeter (IRCSP) is utilized. A channeled polarimeter modulates polarization as a function of wavelength without any moving components encoding polarization information as spectral intensity. Once deployed, the IRCSP will produce the first linear Stokes measurements of cirrus ice clouds in the LWIR .  Due to the large potential wealth of data available from polarimetry, both passive and active polarimetric measurements of cirrus clouds in reflection and transmission have been performed in the near IR and microwave bandwidths.  However, shorter wavelength polarimetric measurements are necessary to probe crystals of smaller diameters in order to decode the full microphysical information. This wiki describes software developed as a part of this channeled spectro-polarimetric method to produce the needed linear Stokes measurements within a form factor suitable for CubeSat deployment.
+
+You can read more about the project:
+[First results from an uncooled LWIR polarimeter for CubeSat Deployment](10.1117/1.OE.59.7.075103)
+
+## Wiki Overview
+This wiki is divided into 4 sections
+1. Instrument control <br/>
+2. File I/O <br/>
+3. Calibration <br/>
+4. Data Reduction <br/>
+
+## Contributors
+Kira Hart
+Meredith Kupinski
+Russell Chipman
+Adrianna Stohn
+Kyler Langworthy
+Jeremy Parkinson
+Jake Health
