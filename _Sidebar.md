@@ -1,2 +1,2 @@
-[Home](https://github.com/kira-hart/stepper-polarimeter/wiki) <br/>
+[Home](https://github.com/Polarization-Lab/IRCSP/wiki) <br/>
 1. Instrument Design and Components <br/>
