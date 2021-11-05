@@ -13,6 +13,7 @@ This wiki is divided into 5 sections
 2. Instrument control <br/>
 3. File I/O <br/>
 4. Calibration <br/>
+https://github.com/Polarization-Lab/IRCSP/wiki/Calibration
 5. Data Reduction <br/>
 
 ## Contributors
