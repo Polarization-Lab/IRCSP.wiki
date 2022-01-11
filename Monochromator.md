@@ -4,5 +4,6 @@
 > _Summary_
 >This script plots the average count response over a specified ROI as a function of the monochromator wavelength. 
 
+First, the monochromator and IR source needs to be aligned together. Collimate the IR source by adjusting the gray knob underneath the black arm, using the boson as live feed, until the image is as clear as possible. This knob moves the IR emitter relative to the rear reflector assembly and the focal point of the parabolic mirror.
 
-The ROI should be selected as the area of the image where the monochromator 
+Align the IR source arm to the entrance slit of the monochromator and set up the single boson to the exit slit. Set wavelength range in script between 7 and 13 microns, there will not be a visible beam from the IR source outside of this range. The ROI should be selected as the area of the image where the monochromator slit and IR source is visible. Run the python script in spyder.
