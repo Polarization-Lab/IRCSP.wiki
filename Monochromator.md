@@ -1,4 +1,4 @@
-# Spectral Response of Monochromator 
+# Spectral Response of Boson 
 
 ## [single_cam_mono_sweep.py](https://github.com/Polarization-Lab/IRCSP/blob/master/calibration/monochromator/single_cam_mono_sweep.py)
 > _Summary_
