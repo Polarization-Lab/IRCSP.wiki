@@ -4,5 +4,4 @@
 3. File I/O <br/>
 4. [IR Testbed](https://github.com/Polarization-Lab/IRCSP/wiki/IR-Testbed) <br/>
    * [Monochromator](https://github.com/Polarization-Lab/IRCSP/wiki/Monochromator) <br/>
-   * [Blackbody](https://github.com/Polarization-Lab/IRCSP/wiki/Blackbody-Target) <br/>
 5. Data Reduction <br/>
