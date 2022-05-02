@@ -6,5 +6,5 @@
    * [Monochromator](https://github.com/Polarization-Lab/IRCSP/wiki/Monochromator) <br/>
 5. Data Reduction <br/>
 6. Funding <br/>
-   *[Space Grant](https://github.com/Polarization-Lab/IRCSP/wiki/UA-NASA-Space-Grant-Proposal)
+   * [Space Grant](https://github.com/Polarization-Lab/IRCSP/wiki/UA-NASA-Space-Grant-Proposal)
 
