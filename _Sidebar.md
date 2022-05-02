@@ -2,7 +2,7 @@
 1. Instrument Design and Components <br/>
 2. Instrument Control <br/>
 3. File I/O <br/>
-4. [Calibration](https://github.com/Polarization-Lab/IRCSP/wiki/Calibration) <br/>
+4. [IR Testbed](https://github.com/Polarization-Lab/IRCSP/wiki/Calibration) <br/>
    * [Monochromator](https://github.com/Polarization-Lab/IRCSP/wiki/Monochromator) <br/>
    * [Blackbody](https://github.com/Polarization-Lab/IRCSP/wiki/Blackbody-Target) <br/>
 5. Data Reduction <br/>
