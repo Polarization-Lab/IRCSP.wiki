@@ -5,6 +5,7 @@
 4. [IR Testbed](https://github.com/Polarization-Lab/IRCSP/wiki/IR-Testbed) <br/>
    * [Monochromator](https://github.com/Polarization-Lab/IRCSP/wiki/Monochromator) <br/>
 5. Data Reduction <br/>
-6. Funding <br/>
+6. [Publications & Awards](https://github.com/Polarization-Lab/IRCSP/wiki/Publications-&-Awards)
+7. Funding <br/>
    * [Space Grant](https://github.com/Polarization-Lab/IRCSP/wiki/UA-NASA-Space-Grant-Proposal)
 
