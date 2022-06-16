@@ -8,4 +8,18 @@ In Dr. Shanks' case, this represents her success on her [Ph.D. thesis, "Infrared
 
 # Masters and Ph.D. Theses 
 
-# Publications 
+# Select Publications 
+
+*  Shanks, Kira A. Hart, Jeremy Parkinson, Jaclyn John, Russell A. Chipman, Dong L. Wu, and Meredith K. Kupinski. ”**_Near space_**
+**_demonstration of a compact LWIR spectro-polarimeter for ice cloud measurements._**” Polarization: Measurement, Analysis,
+and Remote Sensing XV. Vol. 12112. International Society for Optics and Photonics, 2022.
+
+* Shanks, Kira A. Hart, Russell A. Chipman, Dong L. Wu, and Meredith K. Kupinski. **_”Stokes resolved differential temperature:_**
+**_an important metric of polarimetric precision in the long-wave infrared.”_** Polarization Science and Remote Sensing X. Vol.11833. International Society for Optics and Photonics, 2021.
+
+*  Hart, Kira A. , Meredith K. Kupinski, Dong L. Wu, and Russell A. Chipman. _**”First results from an uncooled LWIR polarimeter**_
+_**for cubesat deployment.”**_ Optical Engineering 59.7 (2020): 075103.
+
+* Hart, Kira A, Russell A. Chipman, Dong L. Wu, and Meredith K. Kupinski. _**”Linear Stokes measurement of thermal targets using**_
+_**compact LWIR spectropolarimeter.”**_ Polarization: Measurement, Analysis, and Remote Sensing XIV. Vol. 11412. International
+Society for Optics and Photonics, (2020).
