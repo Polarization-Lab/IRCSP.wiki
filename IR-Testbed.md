@@ -2,4 +2,4 @@ This section describes the experimental steps in characterizing the IR calibrati
 
 The following sections are two pieces of equipment that will be used in calibration/validation studies.
 
-1. [Monochromator](https://github.com/Polarization-Lab/IRCSP/wiki/Monochromator) <br/> 
+1. [Monochromator Alignment for Calibration](https://github.com/Polarization-Lab/IRCSP/wiki/Monochromator) <br/> 
